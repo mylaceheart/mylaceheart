@@ -41,11 +41,11 @@ If I do something that bothers you, please let me know ! I will never be upset o
 
   <div align="left">
 
-✦ $\color{#9a938c}{\textup{I don't usually talk first cause I get nervous, but I love to talk, I just ask for patience when doing so ;-) }}$ <br/>
+✦ $\color{#9a938c}{\textup{I love to talk, I just won't usually initiate the conversation}}$ <br/>
 ✧ $\color{#403A93}{\textup{Tone tags are not a necessity when talking to me, but they are greatly appreciated ! }}$ <br/>
 ✦ $\color{#F5F5F5}{\textup{I do not roleplay on here, so please do not pretend to with me. I will not act like the character I am cosplaying as}}$ <br/>
 ✧ $\color{#403A93}{\textup{I am anti-harassment but I do block freely ,, gulp }}$ <br/>
-✦ $\color{#9a938c}{\textup{Joke flirting / srs flirting is fine I really don't care}}$ <br/>
+✦ $\color{#9a938c}{\textup{Joke flirting is fine I really don't care but I do have a girlfriend}}$ <br/>
 
 </div>
 </details>
@@ -55,11 +55,11 @@ If I do something that bothers you, please let me know ! I will never be upset o
   <summary>$\huge{\textsf{﹒﹒𝓓NI}}$</summary>
 
   <div align="left">
-✧ $\color{#403A93}{\textup{Homophobes, transphobes, racists, republicans, those who identify exclusively as men (genderfluid, bigender, etc, not included)}}$<br/>
+✧ $\color{#403A93}{\textup{Homophobes, transphobes, racists, republicans, those who identify exclusively as men}}$<br/>
 ✦ $\color{#9a938c}{\textup{Proshippers/Darkshippers/Anything problematic of the sort / if you do not support it yourself but surround yourself with people who do}}$ <br/>
-✧ $\color{#F5F5F5}{\textup{The Coffin of Andy and Leyley / Ranfen / Hazbin Hotel / Helluva Boss fans}}$ <br/>
+✧ $\color{#F5F5F5}{\textup{The Coffin of Andy and Leyley / Ranfen / Vivziepop supporters}}$ <br/>
 ✦ $\color{#9a938c}{\textup{Anyone under 17 ! I don't mind chatting, but don't expect me to add you}}$ <br/>
-✧ $\color{#403A93}{\textup{Rude, nonsharing yumes / 'doubles dni' ,, avid Caitlyn/Vi haters (I don't care that much, I'm just asking for you to be respectful)}}$ <br/>
+✧ $\color{#403A93}{\textup{Nonsharing yumes / 'doubles dni'}}$ <br/>
 </details>
 
  </div>
